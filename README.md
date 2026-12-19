@@ -61,9 +61,9 @@ If you want to learn more about me and what I do, check out my website: [Damien 
 
 ## My Recent Activity 🧑‍💻
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#1](https://github.com/damienjburks/homelab-helm-charts/pull/1) in [damienjburks/homelab-helm-charts](https://github.com/damienjburks/homelab-helm-charts)
-2. 💪 Opened PR [#1](https://github.com/damienjburks/homelab-helm-charts/pull/1) in [damienjburks/homelab-helm-charts](https://github.com/damienjburks/homelab-helm-charts)
-3. 🗣 Commented on [#238](https://github.com/devsecblueprint/devsecblueprint/issues/238) in [devsecblueprint/devsecblueprint](https://github.com/devsecblueprint/devsecblueprint)
-4. ❌ Merged PR [#240](https://github.com/devsecblueprint/devsecblueprint/pull/240) in [devsecblueprint/devsecblueprint](https://github.com/devsecblueprint/devsecblueprint)
-5. 💪 Opened PR [#240](https://github.com/devsecblueprint/devsecblueprint/pull/240) in [devsecblueprint/devsecblueprint](https://github.com/devsecblueprint/devsecblueprint)
+1. ❌ Closed PR [#10](https://github.com/devsecblueprint/lab-devsecops-pipeline-gha/pull/10) in [devsecblueprint/lab-devsecops-pipeline-gha](https://github.com/devsecblueprint/lab-devsecops-pipeline-gha)
+2. ❌ Closed PR [#12](https://github.com/devsecblueprint/lab-devsecops-pipeline-gha/pull/12) in [devsecblueprint/lab-devsecops-pipeline-gha](https://github.com/devsecblueprint/lab-devsecops-pipeline-gha)
+3. ❌ Closed PR [#13](https://github.com/devsecblueprint/lab-devsecops-pipeline-gha/pull/13) in [devsecblueprint/lab-devsecops-pipeline-gha](https://github.com/devsecblueprint/lab-devsecops-pipeline-gha)
+4. ❌ Closed PR [#14](https://github.com/devsecblueprint/lab-devsecops-pipeline-gha/pull/14) in [devsecblueprint/lab-devsecops-pipeline-gha](https://github.com/devsecblueprint/lab-devsecops-pipeline-gha)
+5. ❌ Closed PR [#15](https://github.com/devsecblueprint/lab-devsecops-pipeline-gha/pull/15) in [devsecblueprint/lab-devsecops-pipeline-gha](https://github.com/devsecblueprint/lab-devsecops-pipeline-gha)
 <!--END_SECTION:activity-->
