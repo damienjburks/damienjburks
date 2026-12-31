@@ -61,9 +61,9 @@ If you want to learn more about me and what I do, check out my website: [Damien 
 
 ## My Recent Activity 🧑‍💻
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#6](https://github.com/devsecblueprint/lab-devsecops-pipeline-aws-infra/pull/6) in [devsecblueprint/lab-devsecops-pipeline-aws-infra](https://github.com/devsecblueprint/lab-devsecops-pipeline-aws-infra)
-2. ❌ Merged PR [#2](https://github.com/devsecblueprint/lab-devsecops-pipeline-azure-infra/pull/2) in [devsecblueprint/lab-devsecops-pipeline-azure-infra](https://github.com/devsecblueprint/lab-devsecops-pipeline-azure-infra)
-3. ❌ Merged PR [#3](https://github.com/devsecblueprint/lab-devsecops-pipeline-azure-infra/pull/3) in [devsecblueprint/lab-devsecops-pipeline-azure-infra](https://github.com/devsecblueprint/lab-devsecops-pipeline-azure-infra)
-4. 💪 Opened PR [#3](https://github.com/devsecblueprint/lab-devsecops-pipeline-azure-infra/pull/3) in [devsecblueprint/lab-devsecops-pipeline-azure-infra](https://github.com/devsecblueprint/lab-devsecops-pipeline-azure-infra)
-5. ❌ Merged PR [#1](https://github.com/devsecblueprint/lab-devsecops-pipeline-gcp-app/pull/1) in [devsecblueprint/lab-devsecops-pipeline-gcp-app](https://github.com/devsecblueprint/lab-devsecops-pipeline-gcp-app)
+1. ❌ Merged PR [#2](https://github.com/damienjburks/homelab-helm-charts/pull/2) in [damienjburks/homelab-helm-charts](https://github.com/damienjburks/homelab-helm-charts)
+2. 💪 Opened PR [#2](https://github.com/damienjburks/homelab-helm-charts/pull/2) in [damienjburks/homelab-helm-charts](https://github.com/damienjburks/homelab-helm-charts)
+3. ❌ Closed PR [#6](https://github.com/devsecblueprint/lab-devsecops-pipeline-aws-infra/pull/6) in [devsecblueprint/lab-devsecops-pipeline-aws-infra](https://github.com/devsecblueprint/lab-devsecops-pipeline-aws-infra)
+4. ❌ Merged PR [#2](https://github.com/devsecblueprint/lab-devsecops-pipeline-azure-infra/pull/2) in [devsecblueprint/lab-devsecops-pipeline-azure-infra](https://github.com/devsecblueprint/lab-devsecops-pipeline-azure-infra)
+5. ❌ Merged PR [#3](https://github.com/devsecblueprint/lab-devsecops-pipeline-azure-infra/pull/3) in [devsecblueprint/lab-devsecops-pipeline-azure-infra](https://github.com/devsecblueprint/lab-devsecops-pipeline-azure-infra)
 <!--END_SECTION:activity-->
